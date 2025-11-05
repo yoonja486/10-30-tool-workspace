@@ -1,0 +1,7 @@
+package com.kh.start.configuration;
+
+public class SecurityConfigure {
+
+	// 우리의 문제점 : 시큐리티의 formLogin필터가 자꾸만 인증이 안됐다고 회원가입도 못하게 함
+	
+}

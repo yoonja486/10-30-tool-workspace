@@ -1,0 +1,11 @@
+package com.kh.start.configuration.filter;
+
+import org.springframework.web.filter.OncePerRequestFilter;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
+public class JwtFilter extends OncePerRequestFilter {
+	
+	
+}

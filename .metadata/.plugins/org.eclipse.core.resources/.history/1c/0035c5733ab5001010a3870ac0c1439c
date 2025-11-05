@@ -1,0 +1,25 @@
+package com.example.demo;
+
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class BeanConfig {
+
+	/*
+	 * Spring mvc에서 빈으로 등록할 때는 어떻게 했지?
+	 * 
+	 * root-context.xml에 가서 
+	 * <bean class="풀클래스명" id="식별자">
+	 * 		<property 필드값 />
+	 * </bean>
+	 * --------------------------------------------------------
+	 * 
+	 * 
+	 * 
+	 * 
+	 */
+	
+	public StudyBean study() {
+		return new StudyBean();
+	}
+}

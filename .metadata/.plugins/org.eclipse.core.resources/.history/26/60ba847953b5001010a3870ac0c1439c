@@ -1,0 +1,4 @@
+spring.application.name=start
+spring:
+  application:
+    name: start

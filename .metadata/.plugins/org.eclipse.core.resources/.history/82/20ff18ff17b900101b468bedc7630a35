@@ -1,0 +1,33 @@
+package com.kh.start.board.controller;
+
+import java.util.List;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestParam;
+
+import com.kh.start.board.model.dto.BoardDTO;
+
+public class BoardController {
+
+	
+	// 전체 조회
+	// Get boards
+	@GetMapping
+	public ResponseEntity<List<BoardDTO>> findAll(@RequestParam(name="page", defaultValue="0") int pageNo) {
+		
+		List<BoardDTO> boards = boardService.findAll(pageNo);
+		
+	}
+	
+	
+	// 단일조회
+	// GET / boards/primarykey
+	@GetMapping("/{boardNo}")
+	public ResponseEntity<BoardDTO> findByBoardNo(@PathVariable(name="boardNo") Long boardNo) {
+		
+		
+	}
+	
+}

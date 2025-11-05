@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    url: jdbc:oracle:thin:@115.90.212.20:10000:XE
+    username: HGJ20
+    password: HGJ201234
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+    
+server:
+  port: 8081
+
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl

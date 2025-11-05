@@ -1,0 +1,21 @@
+package com.kh.start.auth.model.service;
+
+import java.util.Map;
+
+import com.kh.start.member.model.dto.MemberDTO;
+import com.kh.start.member.model.service.MemberService;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
+
+public class AuthServiceImpl implements MemberService {
+
+	@Override
+	public void signUp(MemberDTO member) {
+		
+		Map<String, String> login(MemberDTO member);
+		
+	}
+
+}

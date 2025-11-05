@@ -1,0 +1,15 @@
+package com.kh.start.board.model.service;
+
+import org.apache.ibatis.session.RowBounds;
+import org.springframework.stereotype.Service;
+
+@Service
+public class BoardServiceImpl implements BoardService{
+
+	
+	@Override
+	public List<BoardDTO> findAll(int pageNo){
+		RowBounds rb = new RowBounds(pageNo * 3, 3);
+		return boardMapper.findAll(rb);
+	}
+}

@@ -1,0 +1,5 @@
+package com.kh.start.board.service;
+
+public class BoardServiceImpl {
+
+}

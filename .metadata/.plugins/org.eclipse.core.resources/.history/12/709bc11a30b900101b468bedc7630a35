@@ -1,0 +1,5 @@
+package com.kh.start.comment.model.dao;
+
+public interface CommentMapper {
+
+}

@@ -1,0 +1,21 @@
+package com.kh.start.member.model.service;
+
+import com.kh.start.member.model.dto.MemberDTO;
+
+public class MemberServiceImpl implements MemberService {
+
+	@Override
+	public void signUp(MemberDTO member) {
+		
+		// 유효성 검사
+		
+		// 아이디 중복 검사
+		
+		// 비밀번호 암호화
+		
+		// ROLE 주기
+		
+		// 매퍼 호출
+	}
+
+}

@@ -1,0 +1,43 @@
+package com.kh.start.configuration.filter;
+
+import java.util.Arrays;
+
+import org.springframework.stereotype.Component;
+import org.springframework.web.filter.OncePerRequestFilter;
+
+import ch.qos.logback.core.filter.Filter;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import lombok.extern.slf4j.Slf4j;
+
+/*
+ * 추상클래서 | 인터페이스(더 용이함)
+ * 
+ * 필드의 공유가 필요할 때, 생성자가 필요할 때, 공통 구현 로직이 많을 때
+ * => 다형성을 적용해야 한다.
+ */
+
+@Slf4j
+@Component
+public class JwtFilter extends OncePerRequestFilter {
+	
+//	private final List<String> permitPath = Arrays.asList(
+//			"/auth/login"
+//	);
+	
+	// 필터의 주요 로직을 구현하는 메소드, 요청이 들어올때 마다 호출됨
+	
+	@Override
+	protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response, Filter<?>) throws Servletexception, IOException {
+		
+		// log.info("진짜로 요청이 들어올 때마다 요친구가 호출되는지 확인");
+		
+		String uri = request.getRequestURI();
+		log.info("요청 어케옴? {}", uri);
+		
+		// 토큰 검증
+		
+		
+		
+	}
+}

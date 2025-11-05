@@ -1,0 +1,5 @@
+package com.kh.start.comment.model.vo;
+
+public class CommentVO {
+
+}

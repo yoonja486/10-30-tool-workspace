@@ -1,0 +1,23 @@
+package com.kh.start.file.service;
+
+import java.util.List;
+
+import com.kh.start.comment.model.dto.CommentDTO;
+import com.kh.start.comment.model.service.CommentService;
+import com.kh.start.comment.model.vo.CommentVO;
+
+public class CommentServiceImpl implements CommentService {
+
+	@Override
+	public CommentVO save(CommentDTO comment) {
+		
+		return null;
+	}
+
+	@Override
+	public List<CommentDTO> findAll(Long boardNo) {
+		
+		return null;
+	}
+
+}

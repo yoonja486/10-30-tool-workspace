@@ -1,0 +1,24 @@
+package com.kh.start.auth.model.service;
+
+import java.util.Map;
+
+import org.springframework.stereotype.Service;
+
+import com.kh.start.member.model.dto.MemberDTO;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
+@Service
+public class AuthServiceImpl implements AuthService {
+
+	@Override
+	public Map<String, String> login(MemberDTO member){
+		
+		// 로그인 구현
+		// 1. 유효성 검증(아이디 / 비밀번호 값이 들어왔는가, 영어 숫자인가, 글자수가 괜찮은가)
+
+		return null;
+	}
+
+}

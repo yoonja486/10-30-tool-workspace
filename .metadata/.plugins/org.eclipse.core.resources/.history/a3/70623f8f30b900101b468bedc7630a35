@@ -1,0 +1,6 @@
+package com.kh.start.comment.model.service;
+
+public interface CommentService {
+
+	
+}

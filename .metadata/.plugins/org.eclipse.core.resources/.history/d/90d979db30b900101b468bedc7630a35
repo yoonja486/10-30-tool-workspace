@@ -1,0 +1,16 @@
+package com.kh.start.comment.model.service;
+
+import java.util.List;
+
+import com.kh.start.comment.model.dto.CommentDTO;
+import com.kh.start.comment.model.vo.CommentVO;
+
+public interface CommentService {
+
+	// 인서트
+	CommentDTO save(CommentVO comment);
+	
+	// 조회
+	List<CommentDTO> findAll(CommentVO comment);
+	
+}

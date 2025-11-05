@@ -1,0 +1,38 @@
+package com.kh.start.file.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.kh.start.auth.model.vo.CustomUserDetails;
+import com.kh.start.board.model.service.BoardService;
+import com.kh.start.comment.model.dto.CommentDTO;
+import com.kh.start.comment.model.service.CommentService;
+import com.kh.start.comment.model.vo.CommentVO;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class CommentServiceImpl implements CommentService {
+
+	private final BoardService boardService;
+	
+	@Override
+	public CommentVO save(CommentDTO comment, CustomUserDetails userDetails) {
+		
+		boardService.findByBoardNo(comment.getRefBoardNo());
+		
+		
+		
+		
+		return null;
+	}
+
+	@Override
+	public List<CommentDTO> findAll(Long boardNo) {
+		
+		return null;
+	}
+
+}

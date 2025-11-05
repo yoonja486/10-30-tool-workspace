@@ -32,7 +32,7 @@ public class FileService {
 			
 			Files.copy(file.getInputStream(), targetLocation, StandardCopyOption.REPLACE_EXISTING);
 			
-			return "http://localhost/uploads/" + originalFilename;
+			return "http://localhost:8081/uploads/" + originalFilename;
 		} catch (IOException e) {
 			throw new RuntimeException("이상요상 파일임 ㅎ");
 		}

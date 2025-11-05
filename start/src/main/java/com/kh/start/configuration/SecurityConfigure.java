@@ -1,7 +1,5 @@
 package com.kh.start.configuration;
-
 import java.util.Arrays;
-
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
@@ -16,14 +14,15 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+// CORS 관련
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
-
+// 사용자 정의 필터
 import com.kh.start.configuration.filter.JwtFilter;
-
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+
 
 @Slf4j
 @Configuration
@@ -60,7 +59,7 @@ public class SecurityConfigure {
 						requests.requestMatchers(HttpMethod.PUT, "/members", "/boards/**").authenticated();
 						requests.requestMatchers(HttpMethod.DELETE, "/members", "/boards/**").authenticated();
 						requests.requestMatchers(HttpMethod.POST, "/boards", "/comments").authenticated();
-						requests.requestMatchers(HttpMethod.GET, "/boards/**", "/comments").permitAll();
+						requests.requestMatchers(HttpMethod.GET, "/boards/**", "/comments", "/uploads/**").permitAll();
 						requests.requestMatchers("/admin/**").hasRole("ADMIN");
 						
 				})
@@ -74,16 +73,17 @@ public class SecurityConfigure {
 				.build();
 		}
 	
-		@Bean
-		public CorsConfigurationSource configurSource() {
-			CorsConfiguration configuration = new CorsConfiguration();
-			configuration.setAllowedOrigins(Arrays.asList("http://localhost:5173"));
-			configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "DELETE", "OPTIONS"));
-			configuration.setAllowedHeaders(Arrays.asList("Authorization", "Content-Type"));
-			configuration.setAllowCredentials(true);
-			UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
-			source.registerCorsConfiguration("/**", configuration);
-		}
+	@Bean
+	public CorsConfigurationSource corsConfigurationSource() {
+	    CorsConfiguration configuration = new CorsConfiguration();
+	    configuration.setAllowedOrigins(Arrays.asList("http://localhost:5173"));
+	    configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "DELETE", "OPTIONS"));
+	    configuration.setAllowedHeaders(Arrays.asList("Authorization", "Content-Type")); //  오타 수정 (Authoriztion → Authorization)
+	    configuration.setAllowCredentials(true);// 혹시나 나중에 추가 할경우 ip(domain)등을 추가 해주면 된다.
+	    UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
+	    source.registerCorsConfiguration("/**", configuration);
+	    return source;// 리액트 단에서 보내는 요청 여기서 다 받음
+	}// 이거를 filterChain 포함필요
 	
 	
 	@Bean

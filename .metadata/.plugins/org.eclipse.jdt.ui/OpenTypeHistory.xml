@@ -8,5 +8,5 @@
     <typeInfo handle="=start/C:\/Program Files\/Amazon Corretto\/jdk21.0.8_9\/lib\/jrt-fs.jar`java.xml=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/20\/docs\/api\/=/&lt;org.w3c.dom(UserDataHandler.class[UserDataHandler" modifiers="1537" timestamp="1752058254000"/>
     <typeInfo handle="=start/C:\/Users\/user1\/.gradle\/caches\/modules-2\/files-2.1\/org.apache.tomcat.embed\/tomcat-embed-core\/10.1.48\/d4c095a353c839a23a401ce9afbcb52d5be97b69\/tomcat-embed-core-10.1.48.jar=/gradle_used_by_scope=/main,test=/&lt;org.apache.catalina.startup(UserDatabase.class[UserDatabase" modifiers="1537" timestamp="1761784792873"/>
     <typeInfo handle="=start/src\/main\/java=/gradle_scope=/main=/=/gradle_used_by_scope=/main,test=/&lt;com.kh.start.board.model.service{BoardService.java[BoardService" modifiers="513" timestamp="1762222568038"/>
-    <typeInfo handle="=start/src\/main\/java=/gradle_scope=/main=/=/gradle_used_by_scope=/main,test=/&lt;com.kh.start.comment.model.service{CommentService.java[CommentService" modifiers="513" timestamp="1762227994025"/>
+    <typeInfo handle="=start/src\/main\/java=/gradle_scope=/main=/=/gradle_used_by_scope=/main,test=/&lt;com.kh.start.comment.model.service{CommentService.java[CommentService" modifiers="513" timestamp="1762233691342"/>
 </typeInfoHistroy>
